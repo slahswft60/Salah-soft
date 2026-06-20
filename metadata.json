@@ -1,0 +1,6 @@
+{
+  "name": "Esteraha - استراحة",
+  "description": "An integrated entertainment lounge for streaming premium movies, series, watch seasons, and follow live sport match scores.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
